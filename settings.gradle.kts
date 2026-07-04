@@ -19,11 +19,6 @@ dependencyResolutionManagement {
 		maven("https://jitpack.io")
 	}
 }
-//includeBuild("../ael"){
-//	dependencySubstitution {
-//		substitute(module("com.github.mdp43140.ael:ael_kt")).using(project(":ael_kt"))
-//	}
-//}
 
 rootProject.name = "LTE Cleaner"
 include(":app") // ":baselineprofile"
