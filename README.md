@@ -37,15 +37,12 @@ __LTE Cleaner is 100% free, open source, no ads, and deletes everything it claim
 - Advertisement folders
 
 To do list (not guaranteed because i'm busy irl):
-- Black background on dark theme?
 - (proper) Fragments?
 - Predictive back gestures?
 - Extra optimizations?
 - Code cleanups
 - Compose? (really low priority, because this will literally take decades to implement, lots of code changes, and importantly will took longer to compile and requires more resource and increases APK size to 50MB!! (see Open Video Editor project, before and after the Compose update))
-- baseline profile (not ready yet...)
 - Clean SD card (has to support minimal Android 10+, hopefully we can use StorageAccessFramework to make this work, but it might be a huge work that can take days, not possible with my spare time)
-- Regex whilelist
 - About screen (designing the UI would be really painful, and using external dependency will also significantly enlarge file size)
 <!-- Scan then clean, instead of doing both at the same time (atleast on some devices that i tested on, it lags when there is so many files)-->
 
@@ -69,11 +66,13 @@ Contribute to this project:
 First, export some variables (for Linux users. Windows user might want to adjust this a bit):
 ```bash
 export JAVA_HOME="${JAVA_HOME:-/usr/lib/jvm/java-21-openjdk-amd64}"
-export ANDROID_SDK_ROOT="${ANDROID_SDK_ROOT:-~/.android/SDK}"```
+export ANDROID_SDK_ROOT="${ANDROID_SDK_ROOT:-~/.android/SDK}"
+```
 
 Then go to the project root directory, and run this command:
 ```bash
-./gradlew :app:assembleRelease```
+./gradlew :app:assembleRelease
+```
 
 if you're using Windows, change `./gradlew` to `gradlew.bat`
 
