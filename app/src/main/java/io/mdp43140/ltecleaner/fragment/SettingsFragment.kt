@@ -1,6 +1,6 @@
 /*
  * SPDX-FileCopyrightText: 2020-2023 Hunter J Drum
- * SPDX-FileCopyrightText: 2024-2025 MDP43140
+ * SPDX-FileCopyrightText: 2024-2026 MDP43140
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 package io.mdp43140.ltecleaner.fragment
@@ -104,7 +104,6 @@ class SettingsFragment: PreferenceFragmentCompat(){
 	}
 	override fun onCreate(savedInstanceState: Bundle?) {
 		super.onCreate(savedInstanceState)
-		setHasOptionsMenu(true) // deprecated, newer api dont need boolean, but compile error
 		enterTransition   = MaterialSharedAxis(MaterialSharedAxis.X, /* forward= */ true )
 		returnTransition  = MaterialSharedAxis(MaterialSharedAxis.X, /* forward= */ false)
 		exitTransition    = MaterialSharedAxis(MaterialSharedAxis.X, /* forward= */ true )

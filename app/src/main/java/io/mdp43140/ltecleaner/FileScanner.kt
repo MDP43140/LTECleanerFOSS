@@ -1,6 +1,6 @@
 /*
  * SPDX-FileCopyrightText: 2020-2023 Hunter J Drum
- * SPDX-FileCopyrightText: 2024-2025 MDP43140
+ * SPDX-FileCopyrightText: 2024-2026 MDP43140
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 package io.mdp43140.ltecleaner
@@ -203,7 +203,7 @@ class FileScanner(private val path: File, context: Context){
 		while (cycles < maxCycles) {
 
 			// cycle indicator
-			addText?.invoke(context,"Running Cycle " + cycles + "/" + maxCycles,0)
+			val _ = addText?.invoke(context,"Running Cycle " + cycles + "/" + maxCycles,0)
 
 			// find/scan files
 			if (foundFiles == null) foundFiles = getListFiles(path)
@@ -234,7 +234,7 @@ class FileScanner(private val path: File, context: Context){
 			++cycles
 		}
 		// cycle indicator
-		addText?.invoke(context,"Finished!",1)
+		val _ = addText?.invoke(context,"Finished!",1)
 		isRunning = false
 		return kilobytesTotal
 	}

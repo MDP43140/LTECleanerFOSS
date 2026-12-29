@@ -1,6 +1,6 @@
 /*
  * SPDX-FileCopyrightText: 2020-2023 Hunter J Drum
- * SPDX-FileCopyrightText: 2024-2025 MDP43140
+ * SPDX-FileCopyrightText: 2024-2026 MDP43140
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 package io.mdp43140.ltecleaner.fragment
@@ -130,16 +130,16 @@ class WhitelistFragment: BaseFragment(){
 			if (whiteListOn.isNullOrEmpty()) getWhitelistOn(prefs)
 			whiteList.apply {
 				add(path)
-				distinct()
+				val _ = distinct()
 				sort()
 			}
 			whiteListOn.apply {
 				add(path)
-				distinct()
+				val _ = distinct()
 				sort()
 			}
 			prefs!!.whitelist = HashSet(whiteList)
-			prefs!!.whitelistOn = HashSet(whiteListOn)
+			prefs.whitelistOn = HashSet(whiteListOn)
 		}
 		fun rmWhiteList(prefs: PreferenceRepository?, path: String) {
 			if (whiteList.isNullOrEmpty()) getWhiteList(prefs)
@@ -147,7 +147,7 @@ class WhitelistFragment: BaseFragment(){
 			whiteList.remove(path)
 			whiteListOn.remove(path)
 			prefs!!.whitelist = HashSet(whiteList)
-			prefs!!.whitelistOn = HashSet(whiteListOn)
+			prefs.whitelistOn = HashSet(whiteListOn)
 		}
 		fun getWhitelistOn(prefs: PreferenceRepository?): List<String> {
 			if (whiteListOn.isNullOrEmpty() && prefs != null) {
@@ -160,7 +160,7 @@ class WhitelistFragment: BaseFragment(){
 				if (isNullOrEmpty()) getWhitelistOn(prefs)
 				if (checked){
 					if (!contains(path)) add(path)
-					distinct()
+					val _ = distinct()
 					sort()
 				} else {
 					remove(path)
