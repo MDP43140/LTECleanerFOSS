@@ -1,6 +1,6 @@
 /*
  * SPDX-FileCopyrightText: 2020-2023 Hunter J Drum
- * SPDX-FileCopyrightText: 2024-2025 MDP43140
+ * SPDX-FileCopyrightText: 2024-2026 MDP43140
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 import java.util.Properties // used by signingConfigs.release (ksProps variable)
@@ -27,8 +27,8 @@ configure<ApplicationExtension> {
 		applicationId = android.namespace
 		minSdk = 24
 		targetSdk = compileSdk
-		versionCode = 65
-		versionName = "5.1.0"
+		versionCode = 66
+		versionName = "5.1.1"
 		testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 		testInstrumentationRunnerArguments["disableAnalytics"] = "true"
 		vectorDrawables {
